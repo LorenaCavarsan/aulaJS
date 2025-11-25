@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Emmet -->
+    <!-- input# : fazer um input com id--> 
+    <!-- body.classe# -->
+    <!-- . = classe e # = id -->
+
+    <form onsubmit="submitEvent(event)" id="meuForm">
+        <input placeholder="nome" minlength="3" type="text" id="nome">
+        <input placeholder="email" type="email" id="email">
+        <input placeholder="senha" type="text" id="senha">
+        <input placeholder="confirmar senha" type="text" id="confirmarSenha">
+
+        <p><label>Residente do Brasil: <input type="checkbox" id="residenteBrasil"></label></p>
+
+        <button type="submit">
+            enviar!
+        </button>
+    </form>
+
+</body>
+
+    <script>
+
+        function submitEvent(event){
+            event.preventDefault()
+
+            const nome = document.getElementById('nome').value
+            const email = document.getElementById('email').value
+            const senha = document.getElementById('senha').value
+            const confirmarSenha = document.getElementById('confirmarSenha').value
+            const residenteBrasil = document.getElementById('residenteBrasil').value
+    
+            alert(nome + '\n' + email + '\n' + senha(senha, confirmarSenha) + '\n' + confirmarSenha)
+
+            function senha(senha, confirmarSenha){
+                if(senha == confirmarSenha){
+                    alert('Senha correta')
+                }
+                else{
+                    alert('Senha incorreta')
+                }
+            }
+
+
+        // if(nome.length >= 3){
+        //     alert('Nome válido')
+        // }
+        // else{
+        //         alert('Nome inválido')
+        //     }
+
+        }
+
+
+      
+    </script>
+</html>

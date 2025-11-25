@@ -1,0 +1,67 @@
+<script>
+    // for (let index = 0;  index < 5; index++) {
+    //     alert('Eu sou a contagem' + index)
+    //     console.log('Eu sou a contagem' + index)
+        
+    // }
+
+    //var -> escopo global
+    // let --> variável para escopo de função
+    // variável de controle
+    //let index = 0 --> variável vai começar com 0
+
+    // index < array.length --> regra de repetição
+    //index++ -> executa o final de cada loop
+
+    // % -> resto da divisão
+
+    const numero = +prompt('Digite o número: ')
+
+    for (let index = 2; index < (numero/2); index++) {
+
+        if(numero == 2){
+            console.log('Primo')
+            break
+        }
+        if(numero % index == 0){
+            alert('Não é primo')
+            console.log('Não é primo')
+            console.log(index)
+            break
+        }
+        else{
+            alert('É primo')
+            console.log('É primo')
+        }   
+    }
+</script>
+
+
+<!-- 3. Operadores de Comparação
+
+Esses operadores são usados para comparar valores e retornar um valor booleano (true ou false).
+
+==: Igualdade (com conversão de tipo)
+
+===: Igualdade estrita (sem conversão de tipo)
+
+!=: Desigualdade (com conversão de tipo)
+
+!==: Desigualdade estrita (sem conversão de tipo)
+
+>: Maior que
+
+<: Menor que
+
+>=: Maior ou igual a
+
+<=: Menor ou igual a -->
+
+
+<!-- 5. Operadores de Incremento e Decremento
+
+Esses operadores alteram o valor de uma variável de maneira simples.
+
+++: Incremento (aumenta 1)
+
+--: Decremento (diminui 1) -->

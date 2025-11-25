@@ -1,0 +1,37 @@
+<form onsubmit="submitEvent(event)" id="meuForm">
+    <input placeholder="nome" minlength="3" type="text" id="nome">
+    <input placeholder="email" type="email" id="email">
+    <input placeholder="senha" type="password" id="senha">
+    <input placeholder="confirmar senha" type="password" id="confirmarSenha">
+
+    <p><label>Residente do Brasil: <input type="checkbox" id="residenteBrasil"></label></p>
+
+    <button type="submit">enviar!</button>
+</form>
+
+<script>
+    function submitEvent(event) {
+        event.preventDefault();
+
+        const nome = document.getElementById('nome').value;
+        const email = document.getElementById('email').value;
+        const senha = document.getElementById('senha').value;
+        const confirmarSenha = document.getElementById('confirmarSenha').value;
+        const residenteBrasil = document.getElementById('residenteBrasil').checked;  // Corrigido para .checked
+
+        // Função para validar as senhas
+        function senha(senha, confirmarSenha) {
+            if (senha === confirmarSenha) {
+                alert('Senhas coincidem!');
+            } else {
+                alert('Senhas não coincidem!');
+            }
+        }
+
+        // Exibindo os dados coletados
+        alert(nome + '\n' + email + '\n' + "Residente no Brasil: " + (residenteBrasil ? "Sim" : "Não"));
+
+        // Chama a função senha para verificar se as senhas são iguais
+        senha(senha, confirmarSenha);
+    }
+</script>

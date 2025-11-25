@@ -1,0 +1,75 @@
+<!-- Criar 3 prompts, num1, num2 e operacao
+Criar as funções para a execução de + - * /
+Baseado na operacao, use if para chamar a function
+Fazer um alert com o resultado -->
+
+<script>
+    var num1 = +prompt('Digite um número')
+    var num2 = +prompt('Digite um segundo número')
+    var operacao = prompt('Escolha uma operação: \n Soma \n Subtração \n Multiplicação \n Divisão')
+  
+  function soma(num1, num2){
+    const resultadoSoma = num1 + num2
+    return resultadoSoma
+  }
+
+  function subtracao(num1, num2){
+    const resultadoSub = num1 - num2
+   return resultadoSub
+  }
+   
+  function multiplicacao(num1, num2){
+    const resultadoMult = num1 * num2
+    return resultadoMult
+  }
+
+  function divisao(num1, num2){
+    if(num2 == 0){
+        alert('Operação inválida')
+    }
+    else {
+        alert(num1 / num2)
+    }
+  }
+
+  if(operacao == 'Soma'){
+    alert(soma(num1, num2))
+  }
+  else if(operacao == 'Subtração'){
+    alert(subtracao(num1, num2))
+  }
+  else if(operacao == 'Multiplicação'){
+    alert(multiplicacao(num1, num2))
+  }
+  else if(operacao == 'Divisão'){
+    divisao(num1, num2)
+  }
+  else {
+    alert('Operação inválida')
+  }
+
+
+
+  //  switch(operacao){
+  //   case 'Soma':
+  //     soma(num1 + num2)
+  //     break
+
+  //   case 'Subtração':
+  //     subtracao (num1 - num2)
+  //     break
+
+  //   case 'Multiplicação':
+  //     multiplicacao (num1 * num2)
+  //     break
+
+  //   case 'Divisão':
+  //     divisao (num1 / num2)
+  //     break
+
+  //   default:
+  //     alert('Operação inválida')
+  // }
+  
+
+</script>

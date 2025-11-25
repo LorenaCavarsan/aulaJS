@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="nomeUsuario">
+    <input type="text" id="cidadeUsuario">
+
+    <!-- <input type="button"> -->
+
+    <button onclick="clickBotao()">
+        click me!
+    </button>
+</body>
+
+<script>
+    const meuInput = document.getElementById("nomeUsuario")
+    const inputNome = document.getElementById('nomeUsuario')
+    const inputCidade = document.getElementById('cidadeUsuario')
+
+    console.log(meuInput.value)
+    console.log(inputCidade.value)
+    meuInput.style.backgroundColor = 'yellow'
+
+    function clickBotao(){
+        console.log(meuInput.value)
+        console.log(inputCidade.value)
+    }
+</script>
+
+</html>

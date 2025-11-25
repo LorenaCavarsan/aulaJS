@@ -1,0 +1,29 @@
+<script>
+   const primeiroNumero = +prompt('Digite um número:')
+     const segundoNumero = +prompt('Digite outro número:')
+     const operacao = prompt('Digite a opração: ')
+
+     if(operacao == '+'){
+        alert(primeiroNumero + segundoNumero)
+     }
+
+     if(operacao == '-'){
+        alert(primeiroNumero - segundoNumero)
+     }
+
+     if(operacao == '*'){
+        alert(primeiroNumero * segundoNumero)
+     }
+
+     if(operacao == '/'){
+        if(segundoNumero == 0){
+            alert('Não coloca 0 no divisor seu ANIMAL!')
+        }
+        else{
+             alert(primeiroNumero / segundoNumero)
+        }
+     }
+
+     // switch -> case
+     // opções -> caso
+</script>
